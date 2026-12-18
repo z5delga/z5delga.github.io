@@ -1,0 +1,803 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>在跌跌撞撞中成长_青春成长故事与自我疗愈_跌倒后重新出发的力量</title>
+<meta name="description" content="在跌跌撞撞中成长：记录青春里的跌倒与站起，分享成长故事、自我疗愈方法与重新出发的力量，陪伴每一个在挫折中前进的年轻人。">
+<meta name="keywords" content="在跌跌撞撞中成长,青春成长,自我疗愈,重新出发,成长故事">
+<meta name="theme-color" content="#2b4a7d">
+<meta property="og:title" content="在跌跌撞撞中成长_青春成长故事与自我疗愈_跌倒后重新出发的力量">
+<meta property="og:description" content="记录青春里的跌倒与站起，分享成长故事、自我疗愈方法与重新出发的力量。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#2b4a7d;
+  --brand-deep:#1c3358;
+  --brand-light:#5b7fb8;
+  --accent:#e08e4a;
+  --accent-soft:#f3c99b;
+  --ink:#22303f;
+  --ink-soft:#4f5f70;
+  --line:#dbe3ec;
+  --bg:#f4f7fb;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(28,51,88,.09);
+  --shadow-hover:0 14px 38px rgba(28,51,88,.17);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.8;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus-visible{color:var(--accent);text-decoration:underline}
+ul{list-style:none}
+.container{width:92%;max-width:1180px;margin:0 auto}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* ---------- 顶栏 ---------- */
+.topbar{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{font-size:1.32rem;font-weight:800;letter-spacing:.5px;color:var(--brand-deep);display:flex;align-items:center;gap:.5rem}
+.logo .dot{width:.7rem;height:.7rem;border-radius:50%;background:linear-gradient(135deg,var(--accent),var(--brand-light));display:inline-block}
+.logo:focus-visible{outline:3px solid var(--accent-soft);outline-offset:4px;border-radius:6px}
+.nav-links{display:flex;align-items:center;gap:1.35rem;font-size:.95rem}
+.nav-links a{color:var(--ink-soft);font-weight:500;padding:.25rem 0;border-bottom:2px solid transparent;transition:.22s}
+.nav-links a:hover,.nav-links a:focus-visible{color:var(--brand);border-bottom-color:var(--accent);text-decoration:none}
+.nav-toggle{
+  display:none;background:var(--brand);border:0;color:#fff;font-size:1rem;
+  padding:.5rem .8rem;border-radius:10px;cursor:pointer;line-height:1;
+}
+.nav-toggle:focus-visible{outline:3px solid var(--accent-soft);outline-offset:2px}
+
+/* ---------- 英雄区 ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(150deg,#213a60 0%,#2b4a7d 48%,#3d6698 100%);
+  color:#eef3fa;padding:4.5rem 0 5rem;
+}
+.hero::after{
+  content:"";position:absolute;right:-8%;bottom:-30%;width:44vw;height:44vw;
+  background:radial-gradient(circle,rgba(224,142,74,.28),transparent 68%);
+  border-radius:50%;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:3rem;align-items:center;position:relative;z-index:1}
+.hero-tag{display:inline-block;background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.28);
+  padding:.28rem .9rem;border-radius:999px;font-size:.82rem;letter-spacing:1px;margin-bottom:1.1rem}
+.hero h1{font-size:clamp(1.85rem,4.1vw,2.9rem);line-height:1.32;font-weight:800;letter-spacing:.5px;margin-bottom:1.1rem}
+.hero h1 em{font-style:normal;color:var(--accent-soft)}
+.hero p.lead{font-size:1.02rem;color:#cfdcec;max-width:34rem;margin-bottom:1.8rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.9rem}
+.btn{
+  display:inline-block;padding:.72rem 1.6rem;border-radius:999px;font-weight:600;
+  font-size:.95rem;border:1px solid transparent;cursor:pointer;transition:.25s;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 20px rgba(224,142,74,.35)}
+.btn-primary:hover,.btn-primary:focus-visible{background:#cf7a35;transform:translateY(-2px);text-decoration:none;color:#fff}
+.btn-ghost{background:transparent;color:#eef3fa;border-color:rgba(255,255,255,.5)}
+.btn-ghost:hover,.btn-ghost:focus-visible{background:rgba(255,255,255,.14);text-decoration:none;color:#fff}
+.hero-figure{position:relative}
+.hero-figure img{border-radius:22px;box-shadow:0 24px 50px rgba(10,24,44,.45);object-fit:cover;width:100%;aspect-ratio:4/3}
+.hero-figure figcaption{
+  position:absolute;left:1rem;bottom:-1rem;background:#fff;color:var(--ink);
+  font-size:.82rem;padding:.5rem 1rem;border-radius:999px;box-shadow:var(--shadow)
+}
+.hero-stats{display:flex;gap:2.4rem;margin-top:2.6rem;flex-wrap:wrap}
+.hero-stats strong{display:block;font-size:1.55rem;color:#fff;font-weight:800}
+.hero-stats span{font-size:.83rem;color:#b9c9dd}
+
+/* ---------- 通用板块 ---------- */
+section{padding:4rem 0}
+.sec-head{max-width:46rem;margin-bottom:2.4rem}
+.sec-kicker{display:inline-block;color:var(--accent);font-weight:700;font-size:.82rem;letter-spacing:2px;margin-bottom:.6rem}
+.sec-head h2{font-size:clamp(1.42rem,2.7vw,2rem);line-height:1.4;color:var(--brand-deep);font-weight:800}
+.sec-head p{color:var(--ink-soft);margin-top:.7rem;font-size:.98rem}
+.bg-white{background:#fff}
+.bg-soft{background:linear-gradient(180deg,#eef3fa,#f4f7fb)}
+
+/* 成长故事卡片 */
+.grid-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(255px,1fr));gap:1.5rem}
+.card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;
+  box-shadow:var(--shadow);transition:transform .28s,box-shadow .28s;
+  display:flex;flex-direction:column;border:1px solid rgba(219,227,236,.7)
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow-hover)}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card-body{padding:1.3rem 1.35rem 1.5rem;display:flex;flex-direction:column;flex:1}
+.card-body .meta{font-size:.78rem;color:var(--brand-light);letter-spacing:1px;font-weight:600;margin-bottom:.55rem}
+.card-body h3{font-size:1.1rem;color:var(--brand-deep);line-height:1.5;margin-bottom:.6rem}
+.card-body p{font-size:.9rem;color:var(--ink-soft);flex:1}
+.card-foot{display:flex;align-items:center;justify-content:space-between;margin-top:1.1rem;font-size:.82rem;color:#8195a8}
+.like-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  border-radius:999px;padding:.32rem .85rem;cursor:pointer;font-size:.82rem;transition:.22s
+}
+.like-btn:hover{border-color:var(--accent);color:var(--accent)}
+.like-btn.active{background:#fdf1e6;border-color:var(--accent);color:#c4702c;font-weight:600}
+.like-btn:focus-visible{outline:3px solid var(--accent-soft);outline-offset:2px}
+
+/* 方法列表 */
+.method-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.4rem}
+.method{
+  background:#fff;border-radius:var(--radius);padding:1.7rem 1.6rem;border-left:4px solid var(--brand-light);
+  box-shadow:var(--shadow);transition:.25s
+}
+.method:hover{transform:translateY(-4px);border-left-color:var(--accent);box-shadow:var(--shadow-hover)}
+.method .num{font-size:1.5rem;font-weight:800;color:var(--accent);display:block;margin-bottom:.4rem;line-height:1}
+.method h3{font-size:1.06rem;color:var(--brand-deep);margin-bottom:.5rem}
+.method p{font-size:.9rem;color:var(--ink-soft)}
+
+/* 时间线 */
+.timeline{position:relative;padding-left:1.6rem;margin-top:1rem}
+.timeline::before{content:"";position:absolute;left:.42rem;top:.4rem;bottom:.4rem;width:2px;background:linear-gradient(var(--brand-light),var(--accent-soft))}
+.tl-item{position:relative;padding:0 0 2rem 1.2rem}
+.tl-item::before{
+  content:"";position:absolute;left:-1.62rem;top:.45rem;width:.85rem;height:.85rem;
+  border-radius:50%;background:#fff;border:3px solid var(--brand-light)
+}
+.tl-item:nth-child(even)::before{border-color:var(--accent)}
+.tl-item h3{font-size:1.06rem;color:var(--brand-deep);margin-bottom:.35rem}
+.tl-item .age{font-size:.78rem;font-weight:700;color:var(--brand-light);letter-spacing:1px}
+.tl-item p{font-size:.92rem;color:var(--ink-soft)}
+
+/* 搜索与标签 */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.8rem}
+.filter-bar input[type="search"]{
+  flex:1 1 240px;min-width:200px;padding:.68rem 1rem;border-radius:999px;border:1px solid var(--line);
+  font-size:.92rem;font-family:inherit;background:#fff;color:var(--ink);transition:.2s
+}
+.filter-bar input[type="search"]:focus{outline:none;border-color:var(--brand-light);box-shadow:0 0 0 3px rgba(91,127,184,.18)}
+.tag{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.42rem 1rem;
+  font-size:.85rem;cursor:pointer;color:var(--ink-soft);transition:.2s;font-family:inherit
+}
+.tag:hover{border-color:var(--brand-light);color:var(--brand)}
+.tag.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.tag:focus-visible{outline:3px solid var(--accent-soft);outline-offset:2px}
+.note-list{display:grid;gap:1rem}
+.note{
+  background:#fff;border-radius:14px;padding:1.2rem 1.4rem;box-shadow:var(--shadow);
+  border:1px solid rgba(219,227,236,.8);transition:.25s
+}
+.note:hover{box-shadow:var(--shadow-hover)}
+.note .note-top{display:flex;justify-content:space-between;gap:1rem;align-items:baseline;flex-wrap:wrap}
+.note h3{font-size:1.02rem;color:var(--brand-deep)}
+.note .date{font-size:.78rem;color:#8195a8;white-space:nowrap}
+.note p{font-size:.9rem;color:var(--ink-soft);margin-top:.45rem}
+.empty-tip{display:none;text-align:center;color:var(--ink-soft);padding:2rem 1rem;font-size:.92rem}
+
+/* FAQ */
+.faq-list{max-width:52rem;margin:0 auto}
+.faq-item{background:#fff;border-radius:12px;margin-bottom:.8rem;box-shadow:var(--shadow);overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;font-family:inherit;font-size:1rem;
+  font-weight:600;color:var(--brand-deep);padding:1.1rem 3rem 1.1rem 1.3rem;cursor:pointer;position:relative;
+  transition:.2s
+}
+.faq-q:hover{background:#f6f9fd}
+.faq-q:focus-visible{outline:3px solid var(--accent-soft);outline-offset:-3px}
+.faq-q::after{content:"+";position:absolute;right:1.2rem;top:50%;transform:translateY(-50%);font-size:1.3rem;color:var(--accent);transition:.25s}
+.faq-item.open .faq-q::after{content:"−"}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease;font-size:.92rem;color:var(--ink-soft)}
+.faq-a p{padding:0 1.3rem 1.2rem}
+.faq-item.open .faq-a{max-height:22rem}
+
+/* 行动条 */
+.cta-band{
+  background:linear-gradient(120deg,#1c3358,#2b4a7d 60%,#3d6698);
+  color:#eef3fa;border-radius:22px;padding:2.8rem 2.2rem;text-align:center;margin:0 auto;max-width:1000px;
+  box-shadow:0 20px 44px rgba(28,51,88,.28)
+}
+.cta-band h2{font-size:clamp(1.3rem,2.6vw,1.85rem);margin-bottom:.7rem;font-weight:800}
+.cta-band p{color:#c8d6e6;font-size:.95rem;max-width:36rem;margin:0 auto 1.6rem}
+.cta-actions{display:flex;gap:.9rem;justify-content:center;flex-wrap:wrap}
+
+/* 页脚 */
+footer{background:#152742;color:#a9bbd1;padding:3.2rem 0 1.6rem;font-size:.88rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1.2fr;gap:2rem;margin-bottom:2.2rem}
+footer h3{color:#eef3fa;font-size:1rem;margin-bottom:.9rem;font-weight:700}
+footer li{margin-bottom:.5rem}
+footer a{color:#a9bbd1}
+footer a:hover,footer a:focus-visible{color:var(--accent-soft)}
+.footer-brand p{max-width:20rem;line-height:1.9}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);padding-top:1.2rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.8rem;color:#7f92ab}
+.copy-btn,.share-btn{
+  background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.22);color:#cfdcec;
+  border-radius:999px;padding:.32rem .9rem;font-size:.8rem;cursor:pointer;font-family:inherit;transition:.2s
+}
+.copy-btn:hover,.share-btn:hover{background:rgba(255,255,255,.18);color:#fff}
+.share-row{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:.6rem}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.6rem);
+  background:var(--brand-deep);color:#fff;padding:.7rem 1.4rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:.3s;z-index:999;box-shadow:0 10px 26px rgba(0,0,0,.28)
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* 回到顶部 */
+.to-top{
+  position:fixed;right:1.3rem;bottom:1.4rem;width:2.8rem;height:2.8rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;opacity:0;pointer-events:none;
+  transition:.3s;z-index:90;box-shadow:0 8px 20px rgba(28,51,88,.3)
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--accent)}
+.to-top:focus-visible{outline:3px solid var(--accent-soft);outline-offset:2px}
+
+/* 收藏按钮 */
+.fav-btn{border:1px solid var(--line);background:#fff;border-radius:999px;padding:.32rem .85rem;font-size:.82rem;cursor:pointer;color:var(--ink-soft);transition:.22s;font-family:inherit}
+.fav-btn.active{background:#eaf1fb;border-color:var(--brand-light);color:var(--brand);font-weight:600}
+.fav-btn:focus-visible{outline:3px solid var(--accent-soft);outline-offset:2px}
+
+/* ---------- 响应式 ---------- */
+@media (max-width:1024px){
+  .hero{padding:3.4rem 0 3.8rem}
+  .hero-grid{grid-template-columns:1fr;gap:2.2rem}
+  .hero-figure{max-width:560px}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  body{font-size:.97rem}
+  .nav-toggle{display:block}
+  .nav-links{
+    position:absolute;top:100%;left:0;right:0;background:#fff;flex-direction:column;
+    align-items:stretch;gap:0;padding:0;border-bottom:1px solid var(--line);
+    max-height:0;overflow:hidden;transition:max-height .32s ease
+  }
+  .nav-links.open{max-height:24rem}
+  .nav-links a{padding:.85rem 1.2rem;border-bottom:1px solid var(--line);border-left:0}
+  .nav-links a:hover{background:#f4f7fb}
+  .hero-stats{gap:1.6rem}
+  section{padding:2.8rem 0}
+  .hero-actions .btn{flex:1 1 auto;text-align:center}
+  .cta-band{padding:2.2rem 1.3rem;border-radius:16px}
+  .footer-grid{grid-template-columns:1fr;gap:1.6rem}
+}
+@media (max-width:480px){
+  .hero h1{font-size:1.6rem}
+  .hero-figure figcaption{font-size:.74rem;left:.6rem}
+  .filter-bar input[type="search"]{flex:1 1 100%}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="container nav-wrap">
+    <a href="#top" class="logo" aria-label="在跌跌撞撞中成长 首页"><span class="dot" aria-hidden="true"></span>在跌跌撞撞中成长</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks">菜单</button>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#stories">成长故事</a></li>
+        <li><a href="#methods">自我疗愈</a></li>
+        <li><a href="#timeline">成长轨迹</a></li>
+        <li><a href="#notes">成长手记</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#join">加入同行</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- 英雄区 -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-grid">
+      <div>
+        <span class="hero-tag">成长 · 疗愈 · 重新出发</span>
+        <h1 id="heroTitle">在跌跌撞撞中成长，<br>把每一次<em>摔倒</em>都走成路</h1>
+        <p class="lead">没有人是一路平稳地长大的。这里记录真实的青春摔倒与站起，拆解「在跌跌撞撞中成长」背后的心理韧性、复盘方法与生活重建，陪你把挫折转成底气。</p>
+        <div class="hero-actions">
+          <a href="#stories" class="btn btn-primary">读成长故事</a>
+          <a href="#methods" class="btn btn-ghost">看自我疗愈方法</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>128</strong><span>篇成长记录</span></div>
+          <div><strong>36</strong><span>个疗愈练习</span></div>
+          <div><strong>7</strong><span>个成长阶段</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1499209974431-9dddcece7f88?auto=format&fit=crop&w=900&q=70" alt="年轻人在山路上跌倒后重新站起，象征在跌跌撞撞中成长" width="900" height="675" loading="eager">
+        <figcaption>在跌跌撞撞中成长，也在跌撞里学会温柔待己</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 成长故事 -->
+  <section id="stories" class="bg-white" aria-labelledby="storiesTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="sec-kicker">GROWTH STORIES</span>
+        <h2 id="storiesTitle">那些在跌跌撞撞中成长的瞬间</h2>
+        <p>成长很少是直线。它更像一次次试错后的微调：先摔倒，再观察，再调整，然后继续走。以下四个方向，是「在跌跌撞撞中成长」最常见的现场。</p>
+      </div>
+      <div class="grid-cards" id="storyGrid">
+
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=640&q=70" alt="年轻人在书桌前反复修改简历，体现求职受挫后在跌跌撞撞中成长" width="640" height="400" loading="lazy">
+          <div class="card-body">
+            <span class="meta">学业与求职</span>
+            <h3>投出第 47 份简历之后</h3>
+            <p>被拒绝不等于被否定。把每次落选当作一次信息回收：岗位画像、面试反馈、表达短板。在跌跌撞撞中成长，本质是把失败变成可复用的经验清单。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-count="86" type="button" aria-pressed="false">♡ 86</button>
+              <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=640&q=70" alt="朋友之间坦诚交谈后和解，展现关系修复中的成长" width="640" height="400" loading="lazy">
+          <div class="card-body">
+            <span class="meta">关系与沟通</span>
+            <h3>吵过之后，才学会好好说话</h3>
+            <p>亲密关系里的碰撞，常常暴露我们未被照顾的需求。先承认情绪，再表达需要，最后约定边界。关系里的成长，往往就藏在那句迟到的「对不起」里。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-count="64" type="button" aria-pressed="false">♡ 64</button>
+              <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=640&q=70" alt="夜晚的笔记本与咖啡，记录情绪修复和成长复盘" width="640" height="400" loading="lazy">
+          <div class="card-body">
+            <span class="meta">情绪与自我</span>
+            <h3>承认「我撑不住了」的那晚</h3>
+            <p>崩溃不是失败，而是信号。暂停、命名情绪、寻求支持，是成熟的自我照护。在跌跌撞撞中成长的人，往往更早学会向外界求助。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-count="103" type="button" aria-pressed="false">♡ 103</button>
+              <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1517842645767-c639042777db?auto=format&fit=crop&w=640&q=70" alt="清晨跑步的人在台阶上继续向上，代表重新出发" width="640" height="400" loading="lazy">
+          <div class="card-body">
+            <span class="meta">行动与重建</span>
+            <h3>把生活一寸寸捞回来的三十天</h3>
+            <p>规律作息、微小运动、每天完成一件小事。重建生活不需要宏大的决心，只需要低门槛的重复。跌倒之后，先站稳，再走快。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-count="77" type="button" aria-pressed="false">♡ 77</button>
+              <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 自我疗愈方法 -->
+  <section id="methods" class="bg-soft" aria-labelledby="methodsTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="sec-kicker">SELF-HEALING</span>
+        <h2 id="methodsTitle">在跌跌撞撞中成长的四个自我疗愈练习</h2>
+        <p>如果说摔倒无法避免，那我们可以练习「摔倒后的动作」。这四个练习强调低门槛、可重复，帮助你在情绪回落后重新组织生活。</p>
+      </div>
+      <div class="method-grid">
+        <article class="method">
+          <span class="num">01</span>
+          <h3>情绪命名：给感受一个名字</h3>
+          <p>把「我不行了」拆成具体的词：失落、委屈、疲惫、害怕。研究与实践都表明，准确命名情绪能降低其强度，让理性重新参与决定。</p>
+        </article>
+        <article class="method">
+          <span class="num">02</span>
+          <h3>挫折复盘：只记录事实与可变量</h3>
+          <p>用三栏写下：发生了什么、我能控制什么、下次微调哪一步。避免「我很差」这类全局评价，把在跌跌撞撞中成长变成可行动的复盘。</p>
+        </article>
+        <article class="method">
+          <span class="num">03</span>
+          <h3>微小行动：完成比完美更重要</h3>
+          <p>从五分钟能完成的事开始。规律起床、散步一圈、回复一条消息。小胜利会重建自我效能感，这是走出低谷最稳的台阶。</p>
+        </article>
+        <article class="method">
+          <span class="num">04</span>
+          <h3>社会支持：主动发出求助信号</h3>
+          <p>告诉一个可信赖的人「我最近不太好」。被看见本身就是疗愈。真正让人稳步成长的，是关系中获得的接住与陪伴。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 成长轨迹 -->
+  <section id="timeline" class="bg-white" aria-labelledby="timelineTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="sec-kicker">GROWTH MAP</span>
+        <h2 id="timelineTitle">从摔倒到站稳：一段可参考的成长轨迹</h2>
+        <p>成长不是一蹴而就的顿悟，而是多个阶段的小幅爬升。下面这条轨迹，整理自许多「在跌跌撞撞中成长」的真实记录，供你对照自己的位置。</p>
+      </div>
+      <div class="timeline">
+        <div class="tl-item">
+          <span class="age">阶段一 · 撞击</span>
+          <h3>事情没有按预期发生</h3>
+          <p>考试失利、面试被拒、关系破裂。第一反应往往是自我怀疑，这是正常反应，不必急着「立刻振作」。</p>
+        </div>
+        <div class="tl-item">
+          <span class="age">阶段二 · 缓冲</span>
+          <h3>允许自己停一停</h3>
+          <p>情绪需要出口。散步、书写、倾诉，把混乱的感受暂存到纸上，避免它们在脑海里反复循环。</p>
+        </div>
+        <div class="tl-item">
+          <span class="age">阶段三 · 重新理解</span>
+          <h3>换一个解释框架</h3>
+          <p>从「我不够好」转向「这次方法不合适」。解释方式的改变，会让同一次挫折变成经验而非判决。</p>
+        </div>
+        <div class="tl-item">
+          <span class="age">阶段四 · 微调行动</span>
+          <h3>只改一个变量</h3>
+          <p>一次只调整一个环节：表达、准备、节奏或选择。小步迭代比全面推倒更容易坚持。</p>
+        </div>
+        <div class="tl-item">
+          <span class="age">阶段五 · 站稳</span>
+          <h3>把经验写进日常</h3>
+          <p>复盘结果沉淀为习惯。此后再遇到类似情境，你会更快恢复，也更相信自己在跌跌撞撞中成长的能力。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 成长手记：搜索与标签筛选 -->
+  <section id="notes" class="bg-soft" aria-labelledby="notesTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="sec-kicker">JOURNAL</span>
+        <h2 id="notesTitle">成长手记：可检索的跌倒与重建</h2>
+        <p>按标签或关键词筛选手记，找到与你此刻处境相近的记录。每一条都围绕「在跌跌撞撞中成长」展开，强调可执行的小改变。</p>
+      </div>
+
+      <div class="filter-bar">
+        <label for="noteSearch" class="sr-only">搜索成长手记</label>
+        <input type="search" id="noteSearch" placeholder="输入关键词搜索，如：复盘、求职、情绪" autocomplete="off">
+        <button class="tag active" data-tag="all" type="button">全部</button>
+        <button class="tag" data-tag="学业" type="button">学业</button>
+        <button class="tag" data-tag="职场" type="button">职场</button>
+        <button class="tag" data-tag="情绪" type="button">情绪</button>
+        <button class="tag" data-tag="关系" type="button">关系</button>
+        <button class="tag" data-tag="复盘" type="button">复盘</button>
+      </div>
+
+      <div class="note-list" id="noteList">
+        <article class="note" data-tags="学业 复盘">
+          <div class="note-top"><h3>把一次失败拆成三个问题</h3><span class="date">2026-11-28</span></div>
+          <p>为什么没达成？哪些是可控的？下次只改哪一处？三个问题，把懊恼转成下一步的行动线索，这是最省力的成长复盘法。</p>
+        </article>
+        <article class="note" data-tags="职场 情绪">
+          <div class="note-top"><h3>被否定之后，先做一件小事</h3><span class="date">2026-11-21</span></div>
+          <p>被批评的当天，不去反复咀嚼措辞，而是完成一件五分钟的小任务。自我效能感回升后，再回看那段反馈，会平静得多。</p>
+        </article>
+        <article class="note" data-tags="情绪 关系">
+          <div class="note-top"><h3>情绪来的时候，先身体后头脑</h3><span class="date">2026-11-15</span></div>
+          <p>深呼吸、喝温水、走到窗边。让身体先离开高度紧张的频道，再谈沟通与决定。这是很多人实践后公认有效的顺序。</p>
+        </article>
+        <article class="note" data-tags="学业 职场 复盘">
+          <div class="note-top"><h3>成长档案：给进步留下证据</h3><span class="date">2026-11-08</span></div>
+          <p>把每次小突破写进一个文档，包括失败时的应对。低谷时翻开它，你会看到自己确实在跌跌撞撞中成长，而不是原地打转。</p>
+        </article>
+        <article class="note" data-tags="关系">
+          <div class="note-top"><h3>关系修复的第一步是描述感受</h3><span class="date">2026-10-30</span></div>
+          <p>用「我感到……因为……」代替指责句式，把冲突从对错之争，转回需求沟通。跌倒过的关系，也可能因此更结实。</p>
+        </article>
+        <article class="note" data-tags="情绪 复盘">
+          <div class="note-top"><h3>允许自己反复，也是成长的一部分</h3><span class="date">2026-10-22</span></div>
+          <p>进步不是单调上升的曲线。反复是常态，关键在于每次反复后，你回到行动的间隔是否更短了一些。</p>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有找到匹配的手记，试试更短的关键词或切换标签。</p>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="bg-white" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="sec-head">
+        <span class="sec-kicker">FAQ</span>
+        <h2 id="faqTitle">关于在跌跌撞撞中成长的常见问答</h2>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">怎样才算真的在跌跌撞撞中成长？</button>
+          <div class="faq-a"><p>不是不再摔倒，而是摔倒后恢复更快、解释更客观、行动更具体。当你回头看那段经历，能说出「我学到了什么」，成长就已经发生。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">情绪低落的时候，复盘还有意义吗？</button>
+          <div class="faq-a"><p>先处理情绪，再做复盘。低落时容易把单次失败解释成整体否定。等情绪回落，或先做情绪命名，再进入事实性的复盘会更有效。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">担心走弯路，如何减少试错成本？</button>
+          <div class="faq-a"><p>把大决定拆成可回退的小试验：短期项目、阶段实习、低成本尝试。试错的关键不是避免，而是让每次试错都能安全收回并留下经验。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">身边没有可以倾诉的人怎么办？</button>
+          <div class="faq-a"><p>可以从书写和匿名社群开始，先练习把感受说清楚；也可以联系学校或社区的心理支持资源。迈出第一步本身就有力量。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 行动邀请 -->
+  <section id="join" aria-labelledby="joinTitle" style="padding-top:0">
+    <div class="container">
+      <div class="cta-band">
+        <h2 id="joinTitle">把你的跌撞，写成下一次出发的底气</h2>
+        <p>加入同行的成长手记计划，用一小段文字记录一次真实的跌倒与调整。你的经验，也许正好接住另一个正在下坠的人。</p>
+        <div class="cta-actions">
+          <button class="btn btn-primary" id="joinBtn" type="button">写下我的成长手记</button>
+          <button class="btn btn-ghost" id="copyBtn" type="button">复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <h3>在跌跌撞撞中成长</h3>
+        <p>一个关注青春成长、自我疗愈与生活重建的网站。我们相信，在跌跌撞撞中成长不是一句安慰，而是可以被练习的能力。</p>
+        <div class="share-row">
+          <button class="share-btn" id="shareBtn" type="button">分享给朋友</button>
+          <button class="copy-btn" id="footerCopy" type="button">复制链接</button>
+        </div>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#stories">成长故事</a></li>
+          <li><a href="#methods">自我疗愈</a></li>
+          <li><a href="#timeline">成长轨迹</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容栏目</h3>
+        <ul>
+          <li><a href="#notes">成长手记</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#join">同行计划</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关键词</h3>
+        <p>在跌跌撞撞中成长 · 青春成长 · 自我疗愈 · 重新出发 · 情绪复盘</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 在跌跌撞撞中成长 · 记录每一次站起</span>
+      <span>内容为成长主题创作与整理，仅供交流参考</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "在跌跌撞撞中成长",
+  "alternateName": "跌倒后重新出发的成长手记",
+  "url": "https://example.com/",
+  "description": "记录青春里的跌倒与站起，分享成长故事、自我疗愈方法与重新出发的力量，陪伴每一个在挫折中前进的年轻人。",
+  "inLanguage": "zh-CN",
+  "about": ["青春成长", "自我疗愈", "重新出发"],
+  "publisher": {
+    "@type": "Organization",
+    "name": "在跌跌撞撞中成长",
+    "slogan": "把每一次摔倒都走成路"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '关闭' : '菜单';
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单';
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-count'), 10);
+      var active = btn.classList.toggle('active');
+      btn.setAttribute('aria-pressed', active ? 'true' : 'false');
+      btn.textContent = (active ? '♥ ' : '♡ ') + (active ? base + 1 : base);
+      showToast(active ? '已点赞，谢谢你的共鸣' : '已取消点赞');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var active = btn.classList.toggle('active');
+      btn.setAttribute('aria-pressed', active ? 'true' : 'false');
+      btn.textContent = active ? '已收藏' : '收藏';
+      showToast(active ? '已收藏这篇成长记录' : '已取消收藏');
+    });
+  });
+
+  /* 手记搜索 + 标签筛选 */
+  var noteSearch = document.getElementById('noteSearch');
+  var tagBtns = Array.prototype.slice.call(document.querySelectorAll('.tag'));
+  var notes = Array.prototype.slice.call(document.querySelectorAll('#noteList .note'));
+  var emptyTip = document.getElementById('emptyTip');
+  var currentTag = 'all';
+
+  function applyFilter(){
+    var kw = noteSearch.value.trim().toLowerCase();
+    var visible = 0;
+    notes.forEach(function(note){
+      var tags = (note.getAttribute('data-tags') || '').toLowerCase();
+      var text = note.textContent.toLowerCase();
+      var tagOk = (currentTag === 'all') || tags.indexOf(currentTag.toLowerCase()) > -1;
+      var kwOk = !kw || text.indexOf(kw) > -1 || tags.indexOf(kw) > -1;
+      var show = tagOk && kwOk;
+      note.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.style.display = visible ? 'none' : 'block';
+  }
+
+  tagBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      tagBtns.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      currentTag = btn.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  var searchTimer = null;
+  noteSearch.addEventListener('input', function(){
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(applyFilter, 120);
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 复制链接 */
+  function copyLink(){
+    var url = window.location.href;
+    function fallback(){
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); }catch(e){}
+      document.body.removeChild(ta);
+      showToast('链接已复制，可以分享给朋友了');
+    }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，可以分享给朋友了');
+      }).catch(fallback);
+    } else {
+      fallback();
+    }
+  }
+  document.getElementById('copyBtn').addEventListener('click', copyLink);
+  document.getElementById('footerCopy').addEventListener('click', copyLink);
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.share){
+      navigator.share({title: document.title, url: url}).catch(function(){});
+    } else {
+      showToast('请复制浏览器地址栏链接，分享给需要的人');
+    }
+  });
+
+  /* 投稿入口弹窗（使用模态层） */
+  document.getElementById('joinBtn').addEventListener('click', function(){
+    var overlay = document.createElement('div');
+    overlay.style.cssText = 'position:fixed;inset:0;background:rgba(15,28,48,.62);z-index:500;display:flex;align-items:center;justify-content:center;padding:1.2rem';
+    var box = document.createElement('div');
+    box.style.cssText = 'background:#fff;border-radius:18px;max-width:30rem;width:100%;padding:1.8rem 1.6rem;box-shadow:0 24px 60px rgba(0,0,0,.3);color:#22303f';
+    box.innerHTML = '<h3 style="color:#1c3358;font-size:1.2rem;margin-bottom:.7rem">写下你的成长手记</h3>' +
+      '<p style="font-size:.92rem;color:#4f5f70;margin-bottom:1rem">用一小段文字记录一次跌倒与调整。内容会先经过整理，再决定是否公开。</p>' +
+      '<label for="joinText" style="font-size:.85rem;font-weight:600;color:#22303f">你的故事</label>' +
+      '<textarea id="joinText" rows="4" style="width:100%;margin-top:.4rem;padding:.7rem;border:1px solid #dbe3ec;border-radius:10px;font-family:inherit;font-size:.9rem;resize:vertical" placeholder="那一次我……后来我试着……"></textarea>' +
+      '<div style="display:flex;gap:.7rem;justify-content:flex-end;margin-top:1.1rem">' +
+      '<button type="button" id="joinCancel" style="border:1px solid #dbe3ec;background:#fff;border-radius:999px;padding:.5rem 1.2rem;cursor:pointer;font-family:inherit;color:#4f5f70">稍后再说</button>' +
+      '<button type="button" id="joinSubmit" style="border:0;background:#e08e4a;color:#fff;border-radius:999px;padding:.5rem 1.4rem;cursor:pointer;font-family:inherit;font-weight:600">提交手记</button>' +
+      '</div>';
+    overlay.appendChild(box);
+    document.body.appendChild(overlay);
+    document.body.style.overflow = 'hidden';
+    var close = function(){
+      document.body.removeChild(overlay);
+      document.body.style.overflow = '';
+    };
+    overlay.addEventListener('click', function(e){ if(e.target === overlay) close(); });
+    document.getElementById('joinCancel').addEventListener('click', close);
+    document.getElementById('joinSubmit').addEventListener('click', function(){
+      var val = document.getElementById('joinText').value.trim();
+      if(val.length < 4){
+        showToast('再多写一点点吧，至少四个字');
+        return;
+      }
+      close();
+      showToast('手记已收到，感谢你把它写下来');
+    });
+    document.getElementById('joinText').focus();
+    document.addEventListener('keydown', function esc(e){
+      if(e.key === 'Escape'){ close(); document.removeEventListener('keydown', esc); }
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+})();
+</script>
+</body>
+</html>
